@@ -1,14 +1,14 @@
 export const metadata = {
   title: "About Sushil Sharma | Front-end Developer | React, Next.js & WhatsApp Agents",
   description:
-    "Sushil Sharma is a Front-end Developer with 6+ years of experience in React, Next.js, React Native and Supabase, and builds WhatsApp Cloud API agents. Available for hire.",
+    "Sushil Sharma is a Front-end Developer with 7 years of experience in React, Next.js, React Native and Supabase, and builds WhatsApp Cloud API agents. Available for hire.",
   alternates: {
     canonical: "https://sushildev.vercel.app/about-sushil-sharma",
   },
   openGraph: {
     title: "About Sushil Sharma | Front-end Developer",
     description:
-      "Front-end Developer with 6+ years of experience specializing in React, Next.js and React Native, with WhatsApp Cloud API agents built on Supabase.",
+      "Front-end Developer with 7 years of experience specializing in React, Next.js and React Native, with WhatsApp Cloud API agents built on Supabase.",
     url: "https://sushildev.vercel.app/about-sushil-sharma",
     type: "profile",
   },
@@ -24,7 +24,7 @@ const profileJsonLd = {
     url: "https://sushildev.vercel.app",
     email: "sushiluideveloper@gmail.com",
     description:
-      "Front-end Developer with 6+ years of experience building scalable web and mobile applications using React, Next.js, React Native and Supabase, and WhatsApp Cloud API agents.",
+      "Front-end Developer with 7 years of experience building scalable web and mobile applications using React, Next.js, React Native and Supabase, and WhatsApp Cloud API agents.",
     knowsAbout: [
       "React.js",
       "Next.js",
@@ -68,7 +68,7 @@ export default function AboutSushilSharma() {
               About Sushil Sharma
             </h2>
             <p className="text-lg leading-relaxed text-gray-700 mb-4">
-              Sushil Sharma is a Front-end Developer with over 6 years of professional experience
+              Sushil Sharma is a Front-end Developer with 7 years of professional experience
               building scalable, high-performance web and mobile applications. He specializes in React.js,
               Next.js and React Native, with full-stack work in Supabase, the WhatsApp Cloud API and AI/LLM integrations.
             </p>
@@ -94,7 +94,7 @@ export default function AboutSushilSharma() {
                 <ul className="space-y-2 text-gray-700">
                   <li>React.js and Next.js</li>
                   <li>JavaScript (ES6+) and TypeScript</li>
-                  <li>Tailwind CSS, Bootstrap, Shadcn UI</li>
+                  <li>Tailwind CSS, NativeWind, Shadcn UI</li>
                   <li>TanStack Query for data fetching</li>
                   <li>React Native for mobile apps</li>
                 </ul>
@@ -137,13 +137,13 @@ export default function AboutSushilSharma() {
             </h2>
             <p className="text-lg leading-relaxed text-gray-700 mb-4">
               Sushil Sharma worked at Keuro Health and Technology LLP (2024&ndash;2026) on the Riyaah
-              e-commerce platform and OMS admin panel, at FLOOID (2023&ndash;2024) on Centrum Wealth,
-              HerKey PWA and EV-Ready India, at Cloudberry360 (2021&ndash;2023) on a payment dashboard,
+              e-commerce platform and OMS admin panel, at FLOOID (2023&ndash;2024) on Centrum Wealthverse,
+              HerKey and EV-Ready India, at Cloudberry360 (2021&ndash;2023) on a payment dashboard,
               and at NVEST (2019&ndash;2021) on an Ethereum Chrome extension.
             </p>
             <p className="text-lg leading-relaxed text-gray-700">
-              He has also built two WhatsApp agents with the WhatsApp Cloud API, Next.js and Supabase:
-              a doctor appointment system and a course enquiry and registration agent, each with an admin dashboard.
+              He has also built NeeedFit, a React Native fitness marketplace with AI plan generation on Supabase,
+              and a WhatsApp doctor appointment agent with the WhatsApp Cloud API, Next.js and Supabase.
             </p>
           </section>
 

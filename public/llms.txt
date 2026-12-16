@@ -2,8 +2,8 @@
 
 ## Identity
 Name: Sushil Sharma
-Title: Front-end Developer
-Specialization: React, Next.js, React Native, WhatsApp Cloud API agents, Supabase
+Title: Front-end Developer | React, Next.js, React Native | AI-Assisted Development
+Specialization: React, Next.js, React Native, Supabase, AI features with LLM APIs, WhatsApp Cloud API
 Location: Guwahati, Assam, India
 Website: https://sushildev.vercel.app
 Email: sushiluideveloper@gmail.com
@@ -11,28 +11,28 @@ LinkedIn: https://www.linkedin.com/in/sushil-sharma-ui-developer
 Available for Hire: Yes
 
 ## Professional Summary
-Sushil Sharma is a Front-end Developer with 6+ years of experience building scalable React.js, Next.js and React Native applications for fintech, e-commerce and SaaS. He focuses on performance, accessibility (WCAG 2.1 AA), design systems, API integration and payment flows, with full-stack experience in Supabase, the WhatsApp Cloud API and AI/LLM integrations.
+Sushil Sharma is a Front-end Developer with 7 years of experience building React, Next.js and React Native products for fintech, e-commerce and SaaS. He works across performance, accessibility (WCAG 2.1 AA), multilingual and RTL interfaces, payment flows and real-time dashboards, and is comfortable owning a project from the first commit and working directly with clients, managers and designers. He also designs and builds backend and AI features with Supabase and LLM APIs, using AI coding tools alongside his own coding, testing and review. He is open to new front-end opportunities.
 
 ## Technical Expertise
 - Frontend: React.js, Next.js, React Native, JavaScript (ES6+), HTML5, CSS3, TypeScript
-- Styling: Tailwind CSS, Bootstrap, Shadcn UI
+- Styling: Tailwind CSS, NativeWind, Shadcn UI
 - Data Fetching and Charts: TanStack Query, Recharts
 - APIs and Integrations: REST, WhatsApp Cloud API, Google Calendar API, Google Sheets API, Razorpay, Stripe, OAuth, Algolia
-- AI: AI/LLM API integration, Vercel AI SDK, TanStack AI, prompt engineering, AI-assisted development
-- Backend-as-a-Service and Auth: Supabase (Auth, Database), Firebase, Clerk
-- Practices: Agile, Scrum, PWA and Chrome extension development, code splitting, Lighthouse auditing, WCAG 2.1 AA
+- AI: Gemini Flash models via Vercel AI SDK, structured output, prompt engineering, TanStack AI, MCP, AI-assisted development (Claude Code, Cursor, Codex)
+- Backend-as-a-Service and Auth: Supabase (Auth, Postgres, RLS, Edge Functions), Firebase, Clerk
+- Quality and Performance: Lighthouse and Core Web Vitals, code splitting, virtualization, client-side caching, WCAG 2.1 AA and ARIA, i18n (English and Arabic RTL), PWA, Chrome extensions
 - Testing: Jest, React Testing Library
-- Tools: Git, GitLab
+- Tools: Claude Code, Cursor, Codex, Git
 
 ## Experience
-- Keuro Health and Technology LLP (Keuro Digital), Front-end Developer, Sep 2024 - Sep 2026: Riyaah e-commerce (English/Arabic, Algolia search) and OMS order management admin panel.
-- FLOOID, Front-end Developer, Aug 2023 - Aug 2024: Centrum Wealth, HerKey PWA, EV-Ready India dashboards.
-- Cloudberry360, Front-end Developer, Sep 2021 - Jul 2023: Apexx payment dashboard, reusable React component library.
+- Keuro Health and Technology LLP (Keuro Digital), Front-end Developer, Sep 2024 - Sep 2026: Riyaah e-commerce (English and Arabic RTL, Algolia search; ~50 MB API response cut to under 300 KB, Lighthouse Performance 80 and SEO 100) and OMS order management admin panel.
+- FLOOID, Front-end Developer, Aug 2023 - Aug 2024: Centrum Wealthverse (web and mobile, live on the Play Store and App Store), HerKey (offline-first PWA), EV-Ready India dashboards (team lead).
+- Cloudberry360, Front-end Developer, Sep 2021 - Jul 2023: Apexx payment dashboard (led front-end), reusable React component library.
 - NVEST, Front-end Developer, Sep 2019 - Jul 2021: Ethereum Chrome extension, multi-cryptocurrency payments.
 
 ## Projects
-- WhatsApp Doctor Appointment Agent: booking, cancellation, prescriptions, Google Calendar and Sheets sync, admin dashboard (WhatsApp Cloud API, Next.js, Supabase).
-- WhatsApp Course Enquiry and Registration Agent: 66 courses in 6 categories, AI answers, registration and enrollment requests, admin panel (WhatsApp Cloud API, Next.js, Supabase).
+- NeeedFit: React Native (Expo) marketplace for gym instructors, with AI workout and diet plan generation and food-photo scanning on Supabase Edge Functions (Gemini Flash models, Vercel AI SDK) and a Next.js admin. Private, demo on request.
+- WhatsApp Doctor Appointment Agent: booking, cancellation, prescriptions, Google Calendar and Sheets sync, admin dashboard (WhatsApp Cloud API, Next.js, Supabase). Private, demo on request.
 
 ## Hiring Relevance
 Sushil Sharma is available for full-time, contract and freelance opportunities. He is best suited for roles such as Front-end Developer, React Developer, Next.js Developer, React Native Developer and full-stack roles using Next.js and Supabase, and for building WhatsApp agents for businesses.

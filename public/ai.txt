@@ -4,20 +4,20 @@
 This website is the professional portfolio of Sushil Sharma, a Front-end Developer based in Guwahati, India. The site showcases his technical expertise, professional projects, and availability for hire.
 
 ## About Sushil Sharma
-Sushil Sharma is a Front-end Developer with 6+ years of experience specializing in React, Next.js and React Native, with full-stack work in Supabase, the WhatsApp Cloud API and AI/LLM integrations.
+Sushil Sharma is a Front-end Developer with 7 years of experience specializing in React, Next.js and React Native. He also designs and builds backend and AI features with Supabase and LLM APIs, using AI coding tools alongside his own coding, testing and review.
 
 His core expertise includes:
 - Building production applications with React.js, Next.js and React Native
-- WhatsApp Cloud API agents: appointment booking, course enquiry and registration, with admin dashboards
+- NeeedFit: a React Native (Expo) fitness marketplace with AI plan generation on Supabase Edge Functions, and a WhatsApp Cloud API doctor appointment agent
 - Google Calendar and Google Sheets integrations
 - Authentication and data with Supabase (Auth, Database), Firebase and Clerk
 - Web performance optimization and accessibility (WCAG 2.1 AA)
-- Responsive user interfaces with Tailwind CSS
+- Responsive user interfaces with Tailwind CSS and NativeWind, including English and Arabic (RTL)
 
 ## Professional Identity
 - Name: Sushil Sharma
 - Role: Front-end Developer
-- Experience: 6+ years
+- Experience: 7 years
 - Location: Guwahati, Assam, India
 - Email: sushiluideveloper@gmail.com
 - LinkedIn: https://www.linkedin.com/in/sushil-sharma-ui-developer

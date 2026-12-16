@@ -1,34 +1,30 @@
 // Sushil Sharma's Resume Data for RAG
 export const resumeData = `
 # Sushil Sharma
-## Front-end Developer
+## Front-end Developer | React, Next.js, React Native | AI-Assisted Development
 
 **Location:** Guwahati, India 781020
 **Phone:** +91-7892808101
 **Email:** sushiluideveloper@gmail.com
 **LinkedIn:** linkedin.com/in/sushil-sharma-ui-developer
-**Portfolio:** sushildev.vercel.app
+**Portfolio:** sushildev.neeed.in
 
 ---
 
 ## Professional Summary
 
-Front-end Developer with 6+ years of experience building scalable React.js, Next.js and React Native applications for fintech, e-commerce and SaaS. Skilled in performance, accessibility (WCAG 2.1 AA), design systems, API integration and payment flows, with full-stack experience in Supabase, WhatsApp Cloud API and AI/LLM integrations.
+Front-end Developer with 7 years of experience building React, Next.js and React Native products for fintech, e-commerce and SaaS. Works across performance, accessibility (WCAG 2.1 AA), multilingual and RTL interfaces, payment flows and real-time dashboards. Comfortable owning a project from the first commit and working directly with clients, managers and designers. Also designs and builds backend and AI features with Supabase and LLM APIs, using AI coding tools alongside his own coding, testing and review. Open to new front-end opportunities.
 
 ---
 
 ## Technical Skills
 
-- **Frontend:** React.js, Next.js, React Native, JavaScript (ES6+), HTML5, CSS3, TypeScript
-- **Data Fetching and Charts:** TanStack Query, Recharts
-- **Styling and UI:** Tailwind CSS, Bootstrap, Shadcn UI, Responsive Design, Virtualization
-- **Design and Docs:** Figma, Adobe XD, Storybook
-- **Testing:** Jest, React Testing Library
-- **APIs and Integrations:** REST, WhatsApp Cloud API, Google Calendar API, Google Sheets API, Razorpay, Stripe, OAuth, Algolia
-- **AI:** AI/LLM API Integration, Vercel AI SDK, TanStack AI, Prompt Engineering, AI-Assisted Development (Claude Code, Cursor, Codex)
-- **Backend-as-a-Service and Auth:** Supabase (Auth, Database), Firebase, Clerk
-- **Practices:** Agile, Scrum, PWA Development, Chrome Extension Development, Code Splitting, Lighthouse Auditing, Client-side Caching, WCAG 2.1 AA, ARIA, i18n
-- **Tools:** Git, GitLab
+- **Core:** React.js, Next.js, React Native (Expo), TypeScript, JavaScript (ES6+), HTML5, CSS3
+- **UI and State:** Tailwind CSS, NativeWind, Shadcn UI, TanStack Query, Zustand, Recharts, Storybook, Figma
+- **Quality and Performance:** Lighthouse and Core Web Vitals, code splitting, virtualization, client-side caching, WCAG 2.1 AA and ARIA, i18n (English and Arabic RTL), PWA, Jest, React Testing Library
+- **Integrations:** REST, WebSocket, OAuth, Algolia, Razorpay, Stripe, Firebase, Clerk, WhatsApp Cloud API, Google Calendar and Sheets APIs
+- **Backend and AI (with AI coding tools):** Supabase (Auth, Postgres, RLS, Edge Functions), Gemini Flash models via Vercel AI SDK, structured output, prompt engineering, TanStack AI, MCP
+- **Tools:** Claude Code, Cursor, Codex, Git, Chrome extensions
 
 ---
 
@@ -36,62 +32,63 @@ Front-end Developer with 6+ years of experience building scalable React.js, Next
 
 ### Front-end Developer at Keuro Health and Technology LLP (Keuro Digital), Hybrid
 **September 2024 - September 2026**
-Riyaah and OMS projects transitioned from FLOOID.
+Riyaah and OMS projects, transitioned from FLOOID.
 
-- **Riyaah E-commerce:** Delivered a multi-language e-commerce platform with Algolia-powered search, fast search response times and full English and Arabic support.
-- **OMS Order Management:** Built an admin panel for managing high-volume orders, product catalog, dynamic banners and inventory with streamlined workflows.
-- Improved web accessibility to WCAG 2.1 AA standards across platforms, expanding reach and supporting inclusive design.
-- Collaborated with design and backend teams in Agile sprints and delivered releases on schedule.
+- **Riyaah E-commerce:** Built a responsive, multi-language storefront whose mobile web experience matches the native app, with Algolia-powered search and full English and Arabic (RTL) support.
+- Optimized data and image loading, bringing a ~50 MB API response down to under 300 KB and moving images to WebP; reached Lighthouse Performance 80 and SEO 100.
+- **OMS Order Management:** Built an admin panel for managing high-volume orders, product catalog, dynamic banners and inventory, with streamlined workflows.
+- Optimized image and video uploads with client-side compression (images converted to WebP), reducing payload size and storage and bandwidth cost.
+- Improved accessibility to WCAG 2.1 AA standards across platforms, widening reach and supporting inclusive design.
+- Worked with managers and the design and backend teams in Agile sprints, reviewed team pull requests and delivered releases on schedule.
 
 ---
 
 ### Front-end Developer at FLOOID (Remote)
 **August 2023 - August 2024**
 
-- **Centrum Wealth:** Built a fintech platform for real-time investment tracking, portfolio management and wealth analytics, with code splitting for faster page loads.
-- **HerKey PWA:** Developed an offline-first Progressive Web App for women professionals with job matching and mentorship features, achieving strong Lighthouse scores.
-- **EV-Ready India (OMI Foundation):** Designed interactive dashboards visualizing EV ecosystem metrics to support data-driven policy decisions for government stakeholders across multiple states.
+- **Centrum Wealthverse:** Took over and built out a fintech platform (web and mobile apps, live on the Play Store and App Store) for real-time investment tracking, portfolio management and wealth analytics. Improved performance with list virtualization on web and mobile, making the heaviest screens smooth, and used code splitting for faster loads.
+- **HerKey:** Built an offline-first Progressive Web App for women professionals (job matching, mentorship) with strong Lighthouse scores; the product is live on the Play Store and App Store.
+- **EV-Ready India (OMI Foundation):** Team lead for interactive dashboards visualizing EV ecosystem metrics, supporting data-driven policy decisions for government stakeholders across multiple states.
 
 ---
 
 ### Front-end Developer at Cloudberry360 (Bengaluru, India)
 **September 2021 - July 2023**
 
-- **Apexx:** Developed and maintained an internal payment system dashboard in React.js for high-volume monthly transactions, cutting payment monitoring time with real-time data visualization.
-- Built a library of reusable React components used across projects, reducing development time and keeping UI/UX consistent.
-- Improved website performance on client projects, raising Lighthouse scores and reducing bounce rates.
-- Delivered responsive, cross-browser websites for Chrome, Firefox, Safari and Edge.
-- Converted Figma wireframes and mockups into pixel-accurate, production-ready code in close collaboration with designers.
+- **Apexx:** Led front-end development of an internal payment dashboard in React.js for high-volume monthly transactions; real-time data visualization cut payment monitoring time.
+- Built a library of reusable React components used across projects, reducing development time and keeping UI consistent.
+- Improved performance on client websites, raising Lighthouse scores and reducing bounce rates.
+- Worked with clients, managers and designers to deliver responsive, cross-browser sites (Chrome, Firefox, Safari, Edge) from Figma designs.
 
 ---
 
 ### Front-end Developer at NVEST (Bengaluru, India)
 **September 2019 - July 2021**
 
-- Developed a Chrome browser extension for Ethereum transactions serving a growing user base.
+- Developed a Chrome extension for Ethereum transactions serving a growing user base.
 - Improved the interface for complex crypto transactions, reducing user errors and transaction completion time.
-- Integrated with the Ethereum blockchain and multiple DApps for reliable, high-success transactions.
-- Implemented secure private key storage and recovery using AES encryption.
+- Integrated the Ethereum blockchain and multiple DApps; secured private key storage and recovery with AES encryption.
 - Integrated multi-cryptocurrency payments (Bitcoin, Ethereum and others) with real-time exchange rates over WebSocket APIs.
 
 ---
 
 ## Projects
 
-### WhatsApp Doctor Appointment Agent
-WhatsApp Cloud API, Next.js, Supabase, Google Calendar API, Google Sheets API.
-- Patients book, view and cancel appointments using interactive lists and buttons, with live slot availability and returning-patient recognition.
-- Doctors set up their account (registration number and signature) and manage the schedule from chat: view today or the week, block time, mark visits complete and send prescriptions.
-- Generates a prescription PDF with a unique Rx number and the doctor's signature, delivered to the patient on WhatsApp.
-- Next.js and Supabase admin dashboard with a calendar view and analytics on appointments, patient status and show-up rate.
-- Syncs each booking to Google Calendar and logs appointments to Google Sheets through a service account.
+Private working projects: live walkthroughs with a test account available on request.
 
-### WhatsApp Course Enquiry and Registration Agent for an Engineering Institute
-WhatsApp Cloud API, Next.js, Supabase, AI/LLM API.
-- Students browse 66 courses across 6 categories and view complete course details in chat, with AI-generated answers to follow-up questions based on the course data.
-- Student registration and course enrollment request flow, with an optional, admin-configurable registration payment (Rs. 99 by default). After the admin verifies the payment, the student receives a 10% discount coupon and the amount is deducted from the enrollment fee.
-- Every registration, paid or not, is followed by a call from the institute to guide the student.
-- Admin panel with full control and configuration: registrations, payment verification, coupons, enrollment requests and the registration fee.
+### NeeedFit: Fitness Instructor Marketplace (demo on request)
+React Native (Expo SDK 54), Expo Router, TypeScript, NativeWind, React Query, Zustand, Supabase, Gemini, Next.js. Backend and AI built with AI coding tools.
+- Mobile marketplace connecting gym instructors with clients: instructor discovery, applications, enrollment, reviews, a workout plan builder and workout session tracking.
+- AI workout and diet plan generation and food-photo scanning on Supabase Edge Functions with Gemini Flash models and the Vercel AI SDK, built with AI coding tools. Output is schema-validated, and code expands AI-generated plan blocks into full plans to keep cost per plan low.
+- Guardrails: server-side exercise pre-filtering, checks for invalid AI-returned exercise IDs, medical-condition safety rules, per-user scan credits with atomic updates, and body photos analyzed and discarded.
+- Supabase Auth (Google OAuth), row-level security on every table and media uploads through Cloudinary. Next.js admin dashboard with money actions (refunds, wallet credit, payouts) kept manual behind a two-step confirm.
+
+### WhatsApp Doctor Appointment Agent (demo on request)
+WhatsApp Cloud API, Next.js, Supabase, Google Calendar API, Google Sheets API. Backend built with AI coding tools.
+- Patients book, view and cancel appointments using interactive lists and buttons, with live slot availability and returning-patient recognition.
+- Doctors register (registration number and signature) and manage their schedule from chat: view today or the week, block time, mark visits complete and send prescriptions.
+- Generates a prescription PDF with a unique Rx number and the doctor's signature, delivered to the patient on WhatsApp.
+- Next.js and Supabase admin dashboard with a calendar view and analytics on appointments, patient status and show-up rate; syncs bookings to Google Calendar and logs them to Google Sheets through a service account.
 
 ---
 

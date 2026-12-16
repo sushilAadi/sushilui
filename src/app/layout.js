@@ -12,7 +12,7 @@ export const metadata = {
   metadataBase: new URL(SITE_URL),
   title: "Sushil Sharma | Front-end Developer | React, Next.js & WhatsApp Agents",
   description:
-    "Sushil Sharma is a Front-end Developer with 6+ years of experience building scalable web and mobile applications with React, Next.js and React Native, plus WhatsApp Cloud API agents with Supabase. Available for hire.",
+    "Sushil Sharma is a Front-end Developer with 7 years of experience building scalable web and mobile applications with React, Next.js and React Native, plus WhatsApp Cloud API agents with Supabase. Available for hire.",
   keywords: [
     "Sushil Sharma",
     "Front-end Developer",
@@ -52,7 +52,7 @@ export const metadata = {
     siteName: "Sushil Sharma — Portfolio",
     title: "Sushil Sharma | Front-end Developer | React, Next.js & WhatsApp Agents",
     description:
-      "Front-end Developer specializing in React, Next.js and React Native, with WhatsApp Cloud API agents built on Supabase. 6+ years of experience building high-performance web applications.",
+      "Front-end Developer specializing in React, Next.js and React Native, with WhatsApp Cloud API agents built on Supabase. 7 years of experience building high-performance web applications.",
   },
   twitter: {
     card: "summary_large_image",
@@ -71,7 +71,7 @@ const personJsonLd = {
   url: SITE_URL,
   email: "sushiluideveloper@gmail.com",
   description:
-    "Front-end Developer with 6+ years of experience building React.js, Next.js and React Native applications for fintech, e-commerce and SaaS, with full-stack work in Supabase, WhatsApp Cloud API and AI/LLM integrations.",
+    "Front-end Developer with 7 years of experience building React.js, Next.js and React Native applications for fintech, e-commerce and SaaS, with full-stack work in Supabase, WhatsApp Cloud API and AI/LLM integrations.",
   knowsAbout: [
     "React.js",
     "Next.js",

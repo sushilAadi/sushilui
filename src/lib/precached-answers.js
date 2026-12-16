@@ -5,27 +5,27 @@ const CONTACT = `📞 Call/WhatsApp: +91 7892808101\n📧 Email: sushiluidevelop
 
 export const precachedAnswers = {
   skills: {
-    answer: `Sushil Sharma's core skills are React.js, Next.js, React Native, JavaScript (ES6+), HTML5, CSS3 and TypeScript. He styles with Tailwind CSS, Bootstrap and Shadcn UI, and uses TanStack Query for data fetching. On the integration side he works with REST APIs, the WhatsApp Cloud API, Google Calendar and Sheets APIs, Razorpay, Stripe, OAuth and Algolia. He builds with AI/LLM APIs (Vercel AI SDK, TanStack AI) and AI-assisted tools like Claude Code, Cursor and Codex. Backend-as-a-Service experience covers Supabase (Auth, Database), Firebase and Clerk. He follows WCAG 2.1 AA accessibility standards and has built PWAs and Chrome extensions.`,
+    answer: `Sushil Sharma's core skills are React.js, Next.js, React Native (Expo), TypeScript, JavaScript (ES6+), HTML5 and CSS3. For UI and state he uses Tailwind CSS, NativeWind, Shadcn UI, TanStack Query, Zustand, Recharts, Storybook and Figma. On quality and performance he works with Lighthouse and Core Web Vitals, code splitting, virtualization, client-side caching, WCAG 2.1 AA and ARIA, i18n (English and Arabic RTL), PWAs, Jest and React Testing Library. His integrations include REST, WebSocket, OAuth, Algolia, Razorpay, Stripe, Firebase, Clerk, the WhatsApp Cloud API and Google Calendar and Sheets APIs. With AI coding tools he also builds backend and AI features: Supabase (Auth, Postgres, RLS, Edge Functions), Gemini Flash models via the Vercel AI SDK, structured output, prompt engineering, TanStack AI and MCP. His tools are Claude Code, Cursor, Codex, Git and Chrome extensions.`,
     sources: ["Resume - Technical Skills"],
   },
 
   experience: {
-    answer: `Sushil Sharma has 6+ years of experience as a Front-end Developer. Most recently he worked at Keuro Health and Technology LLP (Keuro Digital, September 2024 - September 2026), continuing the Riyaah e-commerce and OMS projects. Before that he was at FLOOID (Remote, August 2023 - August 2024) building Centrum Wealth, HerKey PWA and EV-Ready India. Earlier he worked at Cloudberry360 in Bengaluru (September 2021 - July 2023) on a payment dashboard and a reusable React component library, and at NVEST in Bengaluru (September 2019 - July 2021) on an Ethereum Chrome extension and crypto payments.`,
+    answer: `Sushil Sharma has 7 years of experience as a Front-end Developer. Most recently he worked at Keuro Health and Technology LLP (Keuro Digital, September 2024 - September 2026, Hybrid) on the Riyaah e-commerce storefront and the OMS admin panel, where he cut a ~50 MB API response to under 300 KB and reached Lighthouse Performance 80 and SEO 100. Before that he was at FLOOID (Remote, August 2023 - August 2024), building out Centrum Wealthverse (web and mobile apps live on the Play Store and App Store) and HerKey, and leading the team on EV-Ready India dashboards. Earlier he worked at Cloudberry360 in Bengaluru (September 2021 - July 2023), where he led front-end on the Apexx payment dashboard and built a reusable React component library, and at NVEST in Bengaluru (September 2019 - July 2021) on an Ethereum Chrome extension and crypto payments.`,
     sources: ["Resume - Professional Experience"],
   },
 
   projects: {
-    answer: `Sushil has delivered Riyaah E-commerce (bilingual English/Arabic storefront with Algolia search) and the OMS admin panel at Keuro, and Centrum Wealth (fintech), HerKey PWA and EV-Ready India dashboards at FLOOID. He has also built two WhatsApp agents: a Doctor Appointment Agent (booking, cancellation, prescriptions, Google Calendar and Sheets sync, admin dashboard) and a Course Enquiry and Registration Agent for an engineering institute (66 courses in 6 categories, AI answers, registration and enrollment requests, admin panel). Both use the WhatsApp Cloud API, Next.js and Supabase.`,
+    answer: `Sushil has delivered the Riyaah e-commerce storefront (English and Arabic RTL, Algolia search) and the OMS admin panel at Keuro, and Centrum Wealthverse (fintech, web and mobile), HerKey (offline-first PWA) and EV-Ready India dashboards at FLOOID. His private projects (demos on request) are NeeedFit, a React Native (Expo) marketplace for gym instructors with AI workout and diet plans, food-photo scanning and a Next.js admin, and a WhatsApp Doctor Appointment Agent (booking, cancellation, prescriptions, Google Calendar and Sheets sync, admin dashboard) built with the WhatsApp Cloud API, Next.js and Supabase. The backend and AI parts of both were built with AI coding tools.`,
     sources: ["Resume - Projects"],
   },
 
   whatsapp: {
-    answer: `Sushil builds WhatsApp agents on the WhatsApp Cloud API with Next.js and Supabase. His Doctor Appointment Agent lets doctors onboard, block time and send prescription PDFs from chat, while patients book, cancel and rebook with live slots. Every booking syncs to Google Calendar and Google Sheets, and an admin dashboard shows the schedule and analytics. His Course Enquiry and Registration Agent lets students browse 66 courses in 6 categories, ask questions answered by AI, register and request enrollment, with an admin panel for payments, coupons and requests.\n\nWant one for your business?\n${CONTACT}`,
+    answer: `Sushil built a WhatsApp Doctor Appointment Agent on the WhatsApp Cloud API with Next.js and Supabase. Patients book, view and cancel appointments with interactive lists and buttons and live slot availability. Doctors register and manage their schedule from chat, block time, mark visits complete and send prescription PDFs with a unique Rx number. Every booking syncs to Google Calendar and Google Sheets, and an admin dashboard shows the calendar and analytics. The backend was built with AI coding tools, and a demo is available on request.\n\nWant one for your business?\n${CONTACT}`,
     sources: ["Resume - WhatsApp Projects"],
   },
 
   ai: {
-    answer: `Sushil integrates AI/LLM APIs into products, for example the AI-generated answers in his institute enquiry agent, which are based on the course data. He works with the Vercel AI SDK and TanStack AI, applies prompt engineering, and uses AI-assisted development tools such as Claude Code, Cursor and Codex.`,
+    answer: `Sushil designs and builds AI features with LLM APIs, using AI coding tools alongside his own coding, testing and review. In NeeedFit he built AI workout and diet plan generation and food-photo scanning on Supabase Edge Functions with Gemini Flash models and the Vercel AI SDK, with schema-validated structured output and guardrails such as checks for invalid AI-returned exercise IDs, medical-condition safety rules and per-user scan credits. He also works with prompt engineering, TanStack AI and MCP, and uses Claude Code, Cursor and Codex.`,
     sources: ["Resume - AI Skills"],
   },
 
@@ -40,22 +40,22 @@ export const precachedAnswers = {
   },
 
   about: {
-    answer: `Sushil Sharma is a Front-end Developer with 6+ years of experience building scalable React.js, Next.js and React Native applications for fintech, e-commerce and SaaS. He focuses on performance, accessibility (WCAG 2.1 AA), design systems, API integration and payment flows, and has full-stack experience with Supabase, the WhatsApp Cloud API and AI/LLM integrations.`,
+    answer: `Sushil Sharma is a Front-end Developer with 7 years of experience building React, Next.js and React Native products for fintech, e-commerce and SaaS. He works across performance, accessibility (WCAG 2.1 AA), multilingual and RTL interfaces, payment flows and real-time dashboards, and is comfortable owning a project from the first commit and working directly with clients, managers and designers. He also designs and builds backend and AI features with Supabase and LLM APIs, using AI coding tools alongside his own coding, testing and review. He is open to new front-end opportunities.`,
     sources: ["Resume - Professional Summary"],
   },
 
   payments: {
-    answer: `Sushil has worked with payment integrations including Razorpay and Stripe. At NVEST he integrated multi-cryptocurrency payments (Bitcoin, Ethereum and others) with real-time exchange rates over WebSocket APIs. At Cloudberry360 he built a payment system dashboard for high-volume monthly transactions. In his institute WhatsApp agent, students can make an optional registration payment that the admin verifies before issuing a discount coupon.`,
+    answer: `Sushil has worked with payment integrations including Razorpay and Stripe. At NVEST he integrated multi-cryptocurrency payments (Bitcoin, Ethereum and others) with real-time exchange rates over WebSocket APIs. At Cloudberry360 he built a payment system dashboard for high-volume monthly transactions.`,
     sources: ["Resume - Technical Skills & Experience"],
   },
 
   frontend: {
-    answer: `Sushil's primary stack is React.js, Next.js and React Native, with JavaScript (ES6+), HTML5, CSS3 and TypeScript. He styles with Tailwind CSS, Bootstrap and Shadcn UI with a focus on responsive design, and uses TanStack Query for data fetching. He optimizes performance with code splitting, Lighthouse auditing and client-side caching.`,
+    answer: `Sushil's primary stack is React.js, Next.js and React Native, with JavaScript (ES6+), HTML5, CSS3 and TypeScript. He styles with Tailwind CSS, NativeWind and Shadcn UI with a focus on responsive design, and uses TanStack Query for data fetching. He optimizes performance with code splitting, Lighthouse auditing and client-side caching.`,
     sources: ["Resume - Frontend Development Skills"],
   },
 
   backend: {
-    answer: `While primarily a front-end developer, Sushil works with Backend-as-a-Service platforms: Supabase (Auth, Database) and Firebase, plus Clerk for authentication. He integrates REST APIs, the WhatsApp Cloud API, Google Calendar and Sheets APIs, and AI/LLM APIs, and builds Next.js API routes for his WhatsApp agents.\n\nFor more details, contact Sushil at +91 7892808101 (WhatsApp available).`,
+    answer: `While primarily a front-end developer, Sushil also designs and builds backend and AI features, using AI coding tools alongside his own coding, testing and review. He works with Supabase (Auth, Postgres, row-level security, Edge Functions), Firebase and Clerk, and integrates REST, WebSocket, the WhatsApp Cloud API, Google Calendar and Sheets APIs, and Gemini Flash models via the Vercel AI SDK. He built the backends for NeeedFit and his WhatsApp Doctor Appointment Agent this way.\n\nFor more details, contact Sushil at +91 7892808101 (WhatsApp available).`,
     sources: ["Resume - Backend Skills"],
   },
 
@@ -65,7 +65,7 @@ export const precachedAnswers = {
   },
 
   fullstack: {
-    answer: `Sushil is a front-end developer moving into full-stack work. He has 6+ years of front-end experience with React.js, Next.js and React Native, and has built two full WhatsApp agents end to end with Next.js, Supabase and the WhatsApp Cloud API, including admin dashboards, Google Calendar and Sheets sync, and AI-generated answers.\n\nLet's discuss your project!\n${CONTACT}`,
+    answer: `Sushil is a front-end developer who also designs and builds backend and AI features. He has 7 years of front-end experience with React, Next.js and React Native, and with AI coding tools alongside his own coding, testing and review he has built NeeedFit (Supabase Auth, Postgres with row-level security, Edge Functions and Gemini-based AI features, plus a Next.js admin) and a WhatsApp Doctor Appointment Agent (WhatsApp Cloud API, Next.js, Supabase, Google Calendar and Sheets sync).\n\nLet's discuss your project!\n${CONTACT}`,
     sources: ["Resume - Professional Summary"],
   },
 
@@ -75,12 +75,12 @@ export const precachedAnswers = {
   },
 
   keuro: {
-    answer: `At Keuro Health and Technology LLP (Keuro Digital, September 2024 - September 2026, Hybrid), Sushil continued the Riyaah and OMS projects after they transitioned from FLOOID. Riyaah is a multi-language e-commerce platform with Algolia-powered search and full English and Arabic support. OMS is an admin panel for managing high-volume orders, the product catalog, dynamic banners and inventory. He also improved accessibility to WCAG 2.1 AA across the platforms.`,
+    answer: `At Keuro Health and Technology LLP (Keuro Digital, September 2024 - September 2026, Hybrid), Sushil worked on the Riyaah and OMS projects after they transitioned from FLOOID. Riyaah is a responsive, multi-language storefront whose mobile web experience matches the native app, with Algolia-powered search and full English and Arabic (RTL) support. He optimized data and image loading, bringing a ~50 MB API response down to under 300 KB and moving images to WebP, and reached Lighthouse Performance 80 and SEO 100. OMS is an admin panel for high-volume orders, the product catalog, dynamic banners and inventory, where he added client-side image and video compression to cut payload size and storage and bandwidth cost. He also improved accessibility to WCAG 2.1 AA, worked with managers and the design and backend teams in Agile sprints, and reviewed team pull requests.`,
     sources: ["Resume - Keuro Experience"],
   },
 
   flooid: {
-    answer: `At FLOOID (Remote, August 2023 - August 2024), Sushil worked on Centrum Wealth (a fintech platform for real-time investment tracking and portfolio analytics), HerKey PWA (an offline-first Progressive Web App for women professionals) and EV-Ready India (interactive dashboards for government stakeholders).`,
+    answer: `At FLOOID (Remote, August 2023 - August 2024), Sushil took over and built out Centrum Wealthverse, a fintech platform for real-time investment tracking, portfolio management and wealth analytics, with web and mobile apps live on the Play Store and App Store. He used list virtualization on web and mobile and code splitting for smooth, fast screens. He also built HerKey, an offline-first Progressive Web App for women professionals with strong Lighthouse scores, live on the Play Store and App Store, and was team lead for EV-Ready India (OMI Foundation), interactive EV dashboards for government stakeholders across multiple states.`,
     sources: ["Resume - FLOOID Experience"],
   },
 
@@ -120,7 +120,7 @@ export const precachedAnswers = {
   },
 
   hire: {
-    answer: `Sushil Sharma is a Front-end Developer with 6+ years of experience in React.js, Next.js and React Native, and has delivered projects for fintech, e-commerce and government sectors. He is open to full-time, contract and freelance work. Contact him at sushiluideveloper@gmail.com or +91-7892808101, or connect on LinkedIn: linkedin.com/in/sushil-sharma-ui-developer.`,
+    answer: `Sushil Sharma is a Front-end Developer with 7 years of experience in React, Next.js and React Native, and has delivered projects for fintech, e-commerce, SaaS and government stakeholders. He is open to new front-end opportunities. Contact him at sushiluideveloper@gmail.com or +91-7892808101, or connect on LinkedIn: linkedin.com/in/sushil-sharma-ui-developer.`,
     sources: ["Resume - Contact & Summary"],
   },
 
