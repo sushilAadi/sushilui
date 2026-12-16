@@ -7,7 +7,7 @@ import Centrum from "../images/Project/wealthverseweb.png";
 import WealthVerseApp from "../images/Project/WealthVerseApp.png";
 import Apexx from "../images/Project/apexx.svg";
 import WhatsAppDoctor from "../images/Project/whatsappDoctor.png";
-import WhatsAppInstitute from "../images/Project/whatsappInstitute.png";
+import NeeedFit from "../images/Project/neeedfit.png";
 import CryptoX from "../images/Project/crypto.webp";
 import MetaMask from "../images/Project/metamask.webp";
 
@@ -142,13 +142,13 @@ export const allProjects = [
   {
     id: '09',
     category: 'APP',
-    title: 'WhatsApp Course Enquiry Agent',
+    title: 'NeeedFit',
     projectUrl: '',
     status: 'private',
-    techStack: ['WhatsApp Cloud API', 'NextJS', 'Supabase', 'AI/LLM API'],
-    Image: WhatsAppInstitute,
-    highlight: 'W.',
-    description: 'WhatsApp agent for an engineering institute: students browse 66 courses in 6 categories, get AI answers, register and request enrollment, with an admin panel to verify payments and issue coupons.',
+    techStack: ['React-Native', 'Expo', 'Supabase', 'Gemini', 'NextJS'],
+    Image: NeeedFit,
+    highlight: 'N.',
+    description: 'Fitness instructor marketplace app: instructor discovery, enrollment and workout tracking, with AI workout and diet plans and food-photo scanning on Supabase Edge Functions, plus a Next.js admin dashboard.',
     developmentType: 'Full Stack',
     gridArea: 'span 1 / span 1',
     client:"India",
