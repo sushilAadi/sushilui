@@ -3,7 +3,7 @@ export const resumeData = `
 # Sushil Sharma
 ## Front-end Developer | React, Next.js, React Native | AI-Assisted Development
 
-**Location:** Guwahati, India 781020
+**Location:** Chennai, India
 **Phone:** +91-7892808101
 **Email:** sushiluideveloper@gmail.com
 **LinkedIn:** linkedin.com/in/sushil-sharma-ui-developer

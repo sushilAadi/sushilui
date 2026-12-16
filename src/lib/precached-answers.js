@@ -35,7 +35,7 @@ export const precachedAnswers = {
   },
 
   contact: {
-    answer: `You can reach Sushil Sharma at:\n📧 Email: sushiluideveloper@gmail.com\n📞 Phone: +91-7892808101\n🔗 LinkedIn: linkedin.com/in/sushil-sharma-ui-developer\n🌐 Portfolio: sushildev.vercel.app\n\nHe is based in Guwahati, India.`,
+    answer: `You can reach Sushil Sharma at:\n📧 Email: sushiluideveloper@gmail.com\n📞 Phone: +91-7892808101\n🔗 LinkedIn: linkedin.com/in/sushil-sharma-ui-developer\n🌐 Portfolio: sushildev.vercel.app\n\nHe is based in Chennai, India.`,
     sources: ["Resume - Contact Information"],
   },
 
@@ -115,7 +115,7 @@ export const precachedAnswers = {
   },
 
   location: {
-    answer: `Sushil Sharma is based in Guwahati, Assam, India (PIN 781020). He has worked remotely and in hybrid setups, and previously in Bengaluru at Cloudberry360 and NVEST.`,
+    answer: `Sushil Sharma is based in Chennai, Tamil Nadu, India. He has worked remotely and in hybrid setups, and previously in Bengaluru at Cloudberry360 and NVEST.`,
     sources: ["Resume - Location"],
   },
 
@@ -168,7 +168,7 @@ export function getPrecachedAnswer(question) {
     // Personal Info
     { match: /education|degree|college|university|study|qualification|mca|bca/i, key: "education" },
     { match: /contact|email|phone|reach|linkedin|connect|talk/i, key: "contact" },
-    { match: /location|where|city|based|live|guwahati|bengaluru/i, key: "location" },
+    { match: /location|where|city|based|live|chennai|guwahati|bengaluru/i, key: "location" },
 
     // General
     { match: /^(who|about|tell|introduce|summary|describe|what does)/i, key: "about" },

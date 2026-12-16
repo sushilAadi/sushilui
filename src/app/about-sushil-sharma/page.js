@@ -78,7 +78,7 @@ export default function AboutSushilSharma() {
               and maintainable, modular interfaces.
             </p>
             <p className="text-lg leading-relaxed text-gray-700">
-              Sushil Sharma is based in Guwahati, Assam, India and is available for
+              Sushil Sharma is based in Chennai, Tamil Nadu, India and is available for
               full-time, contract, and freelance opportunities worldwide.
             </p>
           </section>

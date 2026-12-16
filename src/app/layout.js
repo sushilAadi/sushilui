@@ -93,8 +93,8 @@ const personJsonLd = {
   ],
   address: {
     "@type": "PostalAddress",
-    addressLocality: "Guwahati",
-    addressRegion: "Assam",
+    addressLocality: "Chennai",
+    addressRegion: "Tamil Nadu",
     addressCountry: "IN",
   },
   alumniOf: {

@@ -1,7 +1,7 @@
 # AI Agent Information — Sushil Sharma Portfolio
 
 ## About This Website
-This website is the professional portfolio of Sushil Sharma, a Front-end Developer based in Guwahati, India. The site showcases his technical expertise, professional projects, and availability for hire.
+This website is the professional portfolio of Sushil Sharma, a Front-end Developer based in Chennai, India. The site showcases his technical expertise, professional projects, and availability for hire.
 
 ## About Sushil Sharma
 Sushil Sharma is a Front-end Developer with 7 years of experience specializing in React, Next.js and React Native. He also designs and builds backend and AI features with Supabase and LLM APIs, using AI coding tools alongside his own coding, testing and review.
@@ -18,7 +18,7 @@ His core expertise includes:
 - Name: Sushil Sharma
 - Role: Front-end Developer
 - Experience: 7 years
-- Location: Guwahati, Assam, India
+- Location: Chennai, Tamil Nadu, India
 - Email: sushiluideveloper@gmail.com
 - LinkedIn: https://www.linkedin.com/in/sushil-sharma-ui-developer
 - Portfolio: https://sushildev.vercel.app

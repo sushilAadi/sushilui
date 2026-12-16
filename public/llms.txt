@@ -4,7 +4,7 @@
 Name: Sushil Sharma
 Title: Front-end Developer | React, Next.js, React Native | AI-Assisted Development
 Specialization: React, Next.js, React Native, Supabase, AI features with LLM APIs, WhatsApp Cloud API
-Location: Guwahati, Assam, India
+Location: Chennai, Tamil Nadu, India
 Website: https://sushildev.vercel.app
 Email: sushiluideveloper@gmail.com
 LinkedIn: https://www.linkedin.com/in/sushil-sharma-ui-developer
