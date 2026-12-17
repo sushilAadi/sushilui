@@ -45,7 +45,7 @@ export default function ClientSideLayout({ children }) {
       contacts: [],
       links: [
         { label: "LinkedIn", href: "https://www.linkedin.com/in/sushil-sharma-ui-developer" },
-        { label: "Download CV", href: "/Sushil-Sharma-Frontend-Developer-Resume.pdf" },
+        { label: "Download CV", href: "/Sushil-Sharma-Frontend-Developer-Resume.pdf?v=20261217" },
       ],
     },
   ];
